@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+*.iml
+__pycache__/
+hs_err_pid*.log
+# Signaturschlüssel und Passwörter gehören nie ins Repository
+*.jks
+*.p12
+*.pfx
+*.keystore

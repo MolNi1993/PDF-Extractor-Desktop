@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=PDF Extractor
+GenericName=PDF page extractor
+GenericName[de]=PDF-Seiten entnehmen
+GenericName[fr]=Extracteur de pages PDF
+Comment=Save selected pages of a PDF as a new PDF
+Comment[ar]=حفظ صفحات محددة من ملف PDF كملف PDF جديد
+Comment[bn]=PDF-এর বাছাই করা পৃষ্ঠা নতুন PDF হিসেবে সংরক্ষণ করুন
+Comment[de]=Ausgewählte Seiten einer PDF als neue PDF speichern
+Comment[es]=Guarda las páginas elegidas de un PDF como PDF nuevo
+Comment[fr]=Enregistrer les pages choisies d’un PDF dans un nouveau PDF
+Comment[hi]=PDF के चुने हुए पेज नई PDF के रूप में सहेजें
+Comment[pt]=Salve as páginas escolhidas de um PDF como um novo PDF
+Comment[ru]=Сохранение выбранных страниц PDF в новый PDF
+Comment[ur]=PDF کے منتخب صفحات نئی PDF کے طور پر محفوظ کریں
+Comment[zh_CN]=将 PDF 中选定的页面另存为新的 PDF
+Exec=pdf-extractor %F
+Icon=io.github.pdfextractor
+Terminal=false
+Categories=Office;
+MimeType=application/pdf;
+Keywords=PDF;extract;pages;split;delete pages;Seiten;pages PDF;
+StartupWMClass=io-github-pdfextractor-MainKt

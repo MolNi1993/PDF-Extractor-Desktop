@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.pdfextractor</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>PDF Extractor</name>
+  <summary>Save selected pages of a PDF as a new PDF</summary>
+  <summary xml:lang="de">Ausgewählte Seiten einer PDF als neue PDF speichern</summary>
+  <summary xml:lang="fr">Enregistrer les pages choisies d’un PDF dans un nouveau PDF</summary>
+  <developer id="io.github.molni1993"><name>MolNi1993</name></developer>
+  <description>
+    <p>PDF Extractor shows every page of a PDF as a thumbnail. Click the pages you need and save them as a new PDF, or move them out of the original in one step. Links, bookmarks, form fields, comments and tags of the remaining pages are kept, and removed pages do not stay hidden in the file.</p>
+    <p>New files are written completely and checked before the original is replaced. Everything happens on your own computer; the program does not need an internet connection.</p>
+  </description>
+  <launchable type="desktop-id">io.github.pdfextractor.desktop</launchable>
+  <url type="homepage">https://github.com/MolNi1993/PDF-Extractor-Desktop</url>
+  <url type="bugtracker">https://github.com/MolNi1993/PDF-Extractor-Desktop/issues</url>
+  <provides><mediatype>application/pdf</mediatype></provides>
+  <screenshots>
+    <screenshot type="default"><image>https://raw.githubusercontent.com/MolNi1993/PDF-Extractor-Desktop/main/docs/images/en/3_pages.png</image></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="@VERSION@" date="@DATE@"/></releases>
+</component>
